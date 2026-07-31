@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة تسجيل الدخول</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background-image:url("https://images.unsplash.com/photo-1509062522246-3755977927d7");
+            background-size:cover;
+            background-repeat:no-repeat;
+            background-position:center;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .login-box{
+            background:rgba(255,255,255,0.9);
+            padding:30px;
+            border-radius:10px;
+            width:350px;
+            text-align:center;
+        }
+
+        h2{
+            color:blue;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:blue;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:darkblue;
+        }
+
+        label{
+            display:block;
+            text-align:right;
+            margin-top:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <h2>جامعة النصر</h2>
+
+    <h1>هذه صفحة تسجيل الدخول</h1>
+
+    <form>
+
+        <label>اسم المستخدم</label>
+        <input type="text" placeholder="أدخل اسم المستخدم">
+
+        <label>كلمة السر</label>
+        <input type="password" placeholder="أدخل كلمة السر">
+
+        <button type="submit">تسجيل الدخول</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
